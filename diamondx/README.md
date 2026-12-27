@@ -1,4 +1,4 @@
-# DiamondX HEN — Amine PS4
+# DiamondX HEN — CHUFI pro Game
 
 Updated userland to use newer JSC bugs.
 
