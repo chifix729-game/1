@@ -1,6 +1,6 @@
 /* chain_1405.js -- PS4 14.05: font UAF -> kernel R/W -> GoldHEN (b19.2) or HEN.
 
-   Ported natively for Amine PS4 from "Kex by scamsploited made by BelgiumModz"
+   Ported natively for Chifix_pro_Game from "Kex by scamsploited made by BelgiumModz"
    (original host: https://kex-scamsploited.netlify.app/), via the public
    mirror at https://github.com/brstation/ps4.github.io/tree/main/scamsploited.
    Attribution and provenance: js/NOTICE-1405.md. GoldHEN 14.05 (b19.2) payload
