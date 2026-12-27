@@ -1,4 +1,4 @@
-# DiamondX HEN — CHUFI pro Game
+# DiamondX HEN — Chifix_pro_Game
 
 Updated userland to use newer JSC bugs.
 
