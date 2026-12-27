@@ -1,6 +1,6 @@
 /*
     afterglow -- PlayStation 4 kernel exploit for firmware 14.00.
-    Kernel stage of this loader, ported to the Chifix_pro_Game host.
+    Kernel stage of this loader, ported to the Amine PS4 host.
 
     Upstream: https://github.com/well0nez/afterglow-web   (afterglow.js)
     Copyright (C) 2026 well0nez -- GNU AGPL v3.0 or later.
@@ -1676,7 +1676,7 @@ async function attempt(ctx, opts) {
   STATE.retry = false;
   /* No " -- " and no ". " in here: this page's logger folds those away as
      prose, and the one line that says what is running should survive it. */
-  say("afterglow kernel stage: firmware " + FW_KEY + " on the Chifix_pro_Game host");
+  say("afterglow kernel stage: firmware " + FW_KEY + " on the Amine PS4 host");
 
   const missing = seedStubs();
   if (missing.length) {
